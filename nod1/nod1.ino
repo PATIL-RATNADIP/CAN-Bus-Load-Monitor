@@ -19,7 +19,7 @@
 // TIMING
 // =====================================
 
-#define HEARTBEAT_INTERVAL 10
+#define HEARTBEAT_INTERVAL 100
 #define FAULT_TIMEOUT 2500
 #define DEBOUNCE_TIME 50
 #define DISPLAY_INTERVAL 250
