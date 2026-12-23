@@ -214,13 +214,11 @@ Node 1 Bus Load: 0.2600%
 
 ```text
 arduino-can-bus-glcd-monitor/
-├── node1_can_monitor/
-│   └── node1_can_monitor.ino    # Node 1 firmware (ID 0x101 / 0x201)
-├── node2_can_monitor/
-│   └── node2_can_monitor.ino    # Node 2 firmware (ID 0x102 / 0x202)
-├── docs/
-│   ├── wiring_diagram.png       # Arduino Mega + MCP2515 + ST7920 schematic
-│   └── glcd_demo.jpg            # Hardware setup photo
+├── node1/
+│   └── node1.ino    # Node 1 firmware (ID 0x101 / 0x201)
+├── node2/
+│   └── node2.ino    # Node 2 firmware (ID 0x102 / 0x202)
+├── imgs        
 └── README.md
 ```
 
