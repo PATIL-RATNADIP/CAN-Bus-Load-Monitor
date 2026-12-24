@@ -218,6 +218,7 @@ arduino-can-bus-glcd-monitor/
 │   └── node1.ino    # Node 1 firmware (ID 0x101 / 0x201)
 ├── node2/
 │   └── node2.ino    # Node 2 firmware (ID 0x102 / 0x202)
+|---Docs
 ├── imgs        
 └── README.md
 ```
